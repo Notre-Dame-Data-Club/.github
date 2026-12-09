@@ -11,9 +11,6 @@ Where card details come from, highest priority first:
        partner-aunalytics                                   -> partner badge ("Aunalytics")
        python, pytorch, fastapi, ...                        -> stack badges (see BADGES)
   3. Repository fields on GitHub (description, primary language)
-
-Only the text between <!-- PROJECTS:START --> and <!-- PROJECTS:END --> is replaced.
-Uses only the Python standard library.
 """
 from __future__ import annotations
 
