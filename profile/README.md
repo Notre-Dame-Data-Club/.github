@@ -32,24 +32,27 @@
 <tr>
 <td width="33%" valign="top">
 <h3 align="center"><a href="https://github.com/Notre-Dame-Data-Club/ResumeParser">ResumeParser</a></h3>
-<p align="center"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Notre-Dame-Data-Club/ResumeParser?style=flat&label=updated&color=082836&labelColor=BA8A00"></p>
+<p align="center"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Notre-Dame-Data-Club/ResumeParser?style=flat-square&amp;label=updated&amp;color=082836&amp;labelColor=BA8A00"></p>
 <p>ResumeScraper Starter Pack - Scrapes and parses resume files in bulk through OCR, YOLOv10 and a local Qwen3 model.</p>
-<p align="center">
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
-</p>
+<p align="center"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"></p>
+<p align="center"><a href="https://github.com/Notre-Dame-Data-Club/ResumeParser"><img alt="Repository" src="https://img.shields.io/badge/Repository-082836?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
 </td>
 <td width="33%" valign="top">
 <h3 align="center"><a href="https://github.com/Notre-Dame-Data-Club/aunalyticsNLSQL">aunalyticsNLSQL</a></h3>
-<p align="center"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Notre-Dame-Data-Club/aunalyticsNLSQL?style=flat&label=updated&color=082836&labelColor=BA8A00"></p>
+<p align="center"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Notre-Dame-Data-Club/aunalyticsNLSQL?style=flat-square&amp;label=updated&amp;color=082836&amp;labelColor=BA8A00"></p>
 <p>Plain-English questions to validated, read-only SQL. FastAPI + Next.js, Ollama with a Gemini fallback.</p>
+<p align="center"><a href="https://github.com/Notre-Dame-Data-Club/aunalyticsNLSQL"><img alt="Repository" src="https://img.shields.io/badge/Repository-082836?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
 </td>
 <td width="33%" valign="top">
 <h3 align="center"><a href="https://github.com/Notre-Dame-Data-Club/DataClub_8451_SP25_Project">DataClub_8451_SP25_Project</a></h3>
-<p align="center"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Notre-Dame-Data-Club/DataClub_8451_SP25_Project?style=flat&label=updated&color=082836&labelColor=BA8A00"></p>
+<p align="center"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Notre-Dame-Data-Club/DataClub_8451_SP25_Project?style=flat-square&amp;label=updated&amp;color=082836&amp;labelColor=BA8A00"></p>
 <p>No description yet.</p>
+<p align="center"><a href="https://github.com/Notre-Dame-Data-Club/DataClub_8451_SP25_Project"><img alt="Repository" src="https://img.shields.io/badge/Repository-082836?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
 </td>
 </tr>
 </table>
+<p align="center"><sub><a href="https://github.com/orgs/Notre-Dame-Data-Club/repositories">Browse all repositories →</a></sub></p>
+<!-- shown: ResumeParser,aunalyticsNLSQL,DataClub_8451_SP25_Project -->
 <!-- PROJECTS:END -->
 
 <p align="center"><a href="https://github.com/orgs/Notre-Dame-Data-Club/repositories">Browse all repositories →</a></p>
