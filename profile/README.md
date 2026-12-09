@@ -31,34 +31,22 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<h3 align="center"><a href="https://github.com/Notre-Dame-Data-Club/ResumeParser">Resume Parser</a></h3>
-<p align="center"><img alt="Club Project, Fall 2026" src="https://img.shields.io/badge/Club%20Project-Fall%202026-082836?style=flat&labelColor=BA8A00"> <img alt="Last commit" src="https://img.shields.io/github/last-commit/Notre-Dame-Data-Club/ResumeParser?style=flat&label=updated&color=082836&labelColor=BA8A00"></p>
-<p>Bulk resume parser that turns PDF resumes into JSON and CSV using OCR, YOLOv10 layout detection and a local Gemma model. A simplified English adaptation of Alibaba&#x27;s SmartResume, with guided Colab notebooks.</p>
+<h3 align="center"><a href="https://github.com/Notre-Dame-Data-Club/ResumeParser">ResumeParser</a></h3>
+<p align="center"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Notre-Dame-Data-Club/ResumeParser?style=flat&label=updated&color=082836&labelColor=BA8A00"></p>
+<p>ResumeScraper Starter Pack - Scrapes and parses resume files in bulk through OCR, YOLOv10 and a local Qwen3 model.</p>
 <p align="center">
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
-<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white">
-<img alt="Transformers" src="https://img.shields.io/badge/Transformers-FFD21E?style=flat&logo=huggingface&logoColor=black">
 </p>
 </td>
 <td width="33%" valign="top">
-<h3 align="center"><a href="https://github.com/Notre-Dame-Data-Club/aunalyticsNLSQL">Natural Language to SQL</a></h3>
-<p align="center"><img alt="Aunalytics, Spring 2026" src="https://img.shields.io/badge/Aunalytics-Spring%202026-082836?style=flat&labelColor=BA8A00"> <img alt="Last commit" src="https://img.shields.io/github/last-commit/Notre-Dame-Data-Club/aunalyticsNLSQL?style=flat&label=updated&color=082836&labelColor=BA8A00"></p>
-<p>Full-stack app that answers plain-English questions about any SQLite database by generating, validating and running read-only SQL. Runs on a local Ollama model with a Gemini fallback.</p>
-<p align="center">
-<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white">
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white">
-<img alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white">
-</p>
+<h3 align="center"><a href="https://github.com/Notre-Dame-Data-Club/aunalyticsNLSQL">aunalyticsNLSQL</a></h3>
+<p align="center"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Notre-Dame-Data-Club/aunalyticsNLSQL?style=flat&label=updated&color=082836&labelColor=BA8A00"></p>
+<p>Plain-English questions to validated, read-only SQL. FastAPI + Next.js, Ollama with a Gemini fallback.</p>
 </td>
 <td width="33%" valign="top">
-<h3 align="center"><a href="https://github.com/Notre-Dame-Data-Club/DataClub_8451_SP25_Project">Complete Journey Retail Analysis</a></h3>
-<p align="center"><img alt="84.51°, Spring 2025" src="https://img.shields.io/badge/84.51%C2%B0-Spring%202025-082836?style=flat&labelColor=BA8A00"> <img alt="Last commit" src="https://img.shields.io/github/last-commit/Notre-Dame-Data-Club/DataClub_8451_SP25_Project?style=flat&label=updated&color=082836&labelColor=BA8A00"></p>
-<p>Cleaning pipeline for 84.51°&#x27;s Complete Journey grocery dataset (transactions, promotions and campaigns) that feeds the team&#x27;s <a href="https://public.tableau.com/app/profile/rene.alzina/viz/DataClub_84_51_final/GeneralAnalysis">Tableau dashboards.</a></p>
-<p align="center">
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
-<img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white">
-<img alt="Tableau" src="https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white">
-</p>
+<h3 align="center"><a href="https://github.com/Notre-Dame-Data-Club/DataClub_8451_SP25_Project">DataClub_8451_SP25_Project</a></h3>
+<p align="center"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Notre-Dame-Data-Club/DataClub_8451_SP25_Project?style=flat&label=updated&color=082836&labelColor=BA8A00"></p>
+<p>No description yet.</p>
 </td>
 </tr>
 </table>
